@@ -1,0 +1,12 @@
+.venv/
+dist/
+build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.DS_Store
+*.zip
+*.ppm
+*.tar.gz
+*.html.bak

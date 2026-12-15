@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>ByteTide 潮速 · 下载进度分析</title><style>/* CSS */</style></head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand"><svg width="38" height="38" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="12" fill="#2150e2"/><path d="M20 6v14m-6-6 6 6 6-6M6 28q4-6 10-2t10 0q4-3 8 0" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ByteTide <span>潮速</span></div>
+  <div class="actions"><button id="help" class="plain">使用说明</button><button id="save">导出<span>记录</span></button>
+  <button class="primary" id="load"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11v6h12v-6M10 13V2L6 6m4-4 4 4"/></svg>导入 CSV</button></div>
+</div></header>
+<main class="wrap">
+  <div class="intro"><div><h1 id="title">下载进度分析</h1><p id="intro">查看实际记录的进度，再决定还可以暂停多久。</p></div>
+    <div class="switch" id="datasets"></div>
+  </div>
+  <div class="top">
+    <section class="hero">
+      <svg id="sea" viewBox="0 0 800 336" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"></svg>
+      <div class="heroTop"><span id="type">已记录进度</span><span id="badge"></span></div>
+      <div class="big"><strong id="percent">—</strong><span>%</span></div>
+      <div class="size"><b id="got"></b> / <span id="total"></span></div>
+      <div class="bar"><i id="done"></i><i id="part"></i></div>
+      <div class="heroBottom"><div><small>剩余数据量</small><b id="left"></b></div><div><small>记录均速</small><b id="speed"></b></div><div><small>按近期速度还需</small><b id="eta"></b></div></div>
+    </section>
+    <section class="panel plan">
+      <div class="line"><h2>截止时间倒推</h2><small>假设条件可调</small></div>
+      <div class="line"><label for="hours">还剩多久</label><span class="number"><input type="number" id="hours" value="6" min=".1" max="720" step=".1"> 小时</span></div>
+      <input type="range" min="1" max="480" id="deadline" value="60" aria-label="距截止的小时数">
+      <div class="line"><label for="what">假设持续网速</label><span class="number"><input id="what" type="number" min=".001" max="10000" step=".001"> MB/s</span></div>
+      <div class="scenario">
+        <small>准时完成至少需要</small><strong id="need"></strong>
+        <p id="slack"></p>
+      </div>
+      <button id="use" class="plain">用近期估算速度计算</button>
+    </section>
+  </div>
+  <section class="panel chart">
+    <div class="line"><div class="chartTitle"><h2>传输记录</h2><small id="range"></small></div><div class="switch" id="mode"><button id="bytes" class="active">累计增量</button><button id="rate">区间速度</button></div></div>
+    <div class="legend"><span id="committed">已记录下载</span><span id="writing">进程写入</span><small id="count"></small></div>
+    <div id="plot"><canvas id="graph" tabindex="0" aria-label="传输采样曲线，用左右方向键查看每个采样点。"></canvas><div id="tip" hidden></div></div>
+    <p id="message"></p>
+  </section>
+  <div class="foot"><span id="time"></span><span>本地分析 · 十进制单位 · ByteTide 0.1</span></div>
+</main>
+<dialog id="about">
+  <h2>怎么读这份报告</h2>
+  <p>文件预分配会让空分卷看起来像已下载完成。配套采集器只在文件夹总量与分卷记录核对一致时，才把已完成文件和未完成分卷的已写入计数相加。进程写入可能包含缓存与其他任务，只作为活动提示。</p>
+  <p>“记录均速”包含采样期间的停顿。“近期速度”参考已完成的计数批次和多个历史时间窗口。若样本不足或计数长期不更新，页面会保留进度并暂停推算。网盘缓存会造成计数延迟。</p>
+  <p>截止时间从最后一次采样算起。输入离截止还有多少小时和假设网速，可查看维持该速度时能额外暂停多久。示例或手动网速仅用于试算。实际完成时间受限速、断网和客户端下载行为影响。</p>
+  <p>CSV 首行使用 seconds,done,total，也可追加 writes。单位为累计秒数、已记录字节、任务总字节和可选的累计进程写入字节。时间须递增，遇到总量变化或进度回退时只分析最后连续的一段。页面只读本地快照，数据不会自动联网更新。</p>
+  <button class="primary" id="ok">明白了</button>
+</dialog>
+<div id="error" role="alert" hidden></div><input type="file" id="file" accept=".csv" hidden>
+<script id="payload" type="application/json">/* DATA */</script>
+<script>/* APP */</script></body></html>

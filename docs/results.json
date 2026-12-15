@@ -1,0 +1,242 @@
+[
+  {
+    "commit": 1,
+    "seconds": 5,
+    "traces": 141,
+    "forecasts": 4002,
+    "winsVsLast": 1955,
+    "withinHistoricalBand": 2504,
+    "methods": {
+      "lastSecond": {
+        "meanAbsoluteKBps": 27.072,
+        "medianAbsoluteKBps": 17.727,
+        "p90AbsoluteKBps": 62.51
+      },
+      "average": {
+        "meanAbsoluteKBps": 51.841,
+        "medianAbsoluteKBps": 38.673,
+        "p90AbsoluteKBps": 108.635
+      },
+      "trailing15": {
+        "meanAbsoluteKBps": 34.815,
+        "medianAbsoluteKBps": 24.707,
+        "p90AbsoluteKBps": 76.719
+      },
+      "ema": {
+        "meanAbsoluteKBps": 30.661,
+        "medianAbsoluteKBps": 21.583,
+        "p90AbsoluteKBps": 68.504
+      },
+      "lastCommit": {
+        "meanAbsoluteKBps": 27.072,
+        "medianAbsoluteKBps": 17.727,
+        "p90AbsoluteKBps": 62.51
+      },
+      "byteTide": {
+        "meanAbsoluteKBps": 26.888,
+        "medianAbsoluteKBps": 18.236,
+        "p90AbsoluteKBps": 61.641
+      }
+    }
+  },
+  {
+    "commit": 1,
+    "seconds": 15,
+    "traces": 139,
+    "forecasts": 3785,
+    "winsVsLast": 2034,
+    "withinHistoricalBand": 2107,
+    "methods": {
+      "lastSecond": {
+        "meanAbsoluteKBps": 34.374,
+        "medianAbsoluteKBps": 24.089,
+        "p90AbsoluteKBps": 77.174
+      },
+      "average": {
+        "meanAbsoluteKBps": 48.883,
+        "medianAbsoluteKBps": 35.165,
+        "p90AbsoluteKBps": 103.379
+      },
+      "trailing15": {
+        "meanAbsoluteKBps": 36.671,
+        "medianAbsoluteKBps": 26.085,
+        "p90AbsoluteKBps": 80.506
+      },
+      "ema": {
+        "meanAbsoluteKBps": 33.578,
+        "medianAbsoluteKBps": 23.428,
+        "p90AbsoluteKBps": 74.381
+      },
+      "lastCommit": {
+        "meanAbsoluteKBps": 34.374,
+        "medianAbsoluteKBps": 24.089,
+        "p90AbsoluteKBps": 77.174
+      },
+      "byteTide": {
+        "meanAbsoluteKBps": 32.487,
+        "medianAbsoluteKBps": 22.398,
+        "p90AbsoluteKBps": 71.238
+      }
+    }
+  },
+  {
+    "commit": 1,
+    "seconds": 30,
+    "traces": 130,
+    "forecasts": 2958,
+    "winsVsLast": 1619,
+    "withinHistoricalBand": 1336,
+    "methods": {
+      "lastSecond": {
+        "meanAbsoluteKBps": 39.852,
+        "medianAbsoluteKBps": 28.283,
+        "p90AbsoluteKBps": 89.152
+      },
+      "average": {
+        "meanAbsoluteKBps": 47.751,
+        "medianAbsoluteKBps": 34.367,
+        "p90AbsoluteKBps": 100.374
+      },
+      "trailing15": {
+        "meanAbsoluteKBps": 39.759,
+        "medianAbsoluteKBps": 27.305,
+        "p90AbsoluteKBps": 86.765
+      },
+      "ema": {
+        "meanAbsoluteKBps": 37.468,
+        "medianAbsoluteKBps": 26.631,
+        "p90AbsoluteKBps": 82.429
+      },
+      "lastCommit": {
+        "meanAbsoluteKBps": 39.852,
+        "medianAbsoluteKBps": 28.283,
+        "p90AbsoluteKBps": 89.152
+      },
+      "byteTide": {
+        "meanAbsoluteKBps": 36.619,
+        "medianAbsoluteKBps": 25.385,
+        "p90AbsoluteKBps": 78.923
+      }
+    }
+  },
+  {
+    "commit": 10,
+    "seconds": 5,
+    "traces": 141,
+    "forecasts": 4002,
+    "winsVsLast": 3788,
+    "withinHistoricalBand": 3929,
+    "methods": {
+      "lastSecond": {
+        "meanAbsoluteKBps": 292.318,
+        "medianAbsoluteKBps": 142.12,
+        "p90AbsoluteKBps": 595.983
+      },
+      "average": {
+        "meanAbsoluteKBps": 52.852,
+        "medianAbsoluteKBps": 39.406,
+        "p90AbsoluteKBps": 111.856
+      },
+      "trailing15": {
+        "meanAbsoluteKBps": 61.96,
+        "medianAbsoluteKBps": 47.341,
+        "p90AbsoluteKBps": 133.131
+      },
+      "ema": {
+        "meanAbsoluteKBps": 71.726,
+        "medianAbsoluteKBps": 53.198,
+        "p90AbsoluteKBps": 156.29
+      },
+      "lastCommit": {
+        "meanAbsoluteKBps": 40.324,
+        "medianAbsoluteKBps": 28.354,
+        "p90AbsoluteKBps": 87.505
+      },
+      "byteTide": {
+        "meanAbsoluteKBps": 41.384,
+        "medianAbsoluteKBps": 29.129,
+        "p90AbsoluteKBps": 90.107
+      }
+    }
+  },
+  {
+    "commit": 10,
+    "seconds": 15,
+    "traces": 139,
+    "forecasts": 3785,
+    "winsVsLast": 3618,
+    "withinHistoricalBand": 2928,
+    "methods": {
+      "lastSecond": {
+        "meanAbsoluteKBps": 289.439,
+        "medianAbsoluteKBps": 141.566,
+        "p90AbsoluteKBps": 607.85
+      },
+      "average": {
+        "meanAbsoluteKBps": 49.763,
+        "medianAbsoluteKBps": 35.338,
+        "p90AbsoluteKBps": 105.41
+      },
+      "trailing15": {
+        "meanAbsoluteKBps": 61.357,
+        "medianAbsoluteKBps": 47.081,
+        "p90AbsoluteKBps": 133.052
+      },
+      "ema": {
+        "meanAbsoluteKBps": 70.824,
+        "medianAbsoluteKBps": 52.025,
+        "p90AbsoluteKBps": 157.061
+      },
+      "lastCommit": {
+        "meanAbsoluteKBps": 41.401,
+        "medianAbsoluteKBps": 29.031,
+        "p90AbsoluteKBps": 91.74
+      },
+      "byteTide": {
+        "meanAbsoluteKBps": 40.998,
+        "medianAbsoluteKBps": 28.534,
+        "p90AbsoluteKBps": 90.45
+      }
+    }
+  },
+  {
+    "commit": 10,
+    "seconds": 30,
+    "traces": 130,
+    "forecasts": 2958,
+    "winsVsLast": 2849,
+    "withinHistoricalBand": 1279,
+    "methods": {
+      "lastSecond": {
+        "meanAbsoluteKBps": 254.993,
+        "medianAbsoluteKBps": 137.735,
+        "p90AbsoluteKBps": 399.205
+      },
+      "average": {
+        "meanAbsoluteKBps": 48.597,
+        "medianAbsoluteKBps": 34.729,
+        "p90AbsoluteKBps": 101.885
+      },
+      "trailing15": {
+        "meanAbsoluteKBps": 61.127,
+        "medianAbsoluteKBps": 46.895,
+        "p90AbsoluteKBps": 128.721
+      },
+      "ema": {
+        "meanAbsoluteKBps": 71.403,
+        "medianAbsoluteKBps": 54.036,
+        "p90AbsoluteKBps": 153.45
+      },
+      "lastCommit": {
+        "meanAbsoluteKBps": 43.805,
+        "medianAbsoluteKBps": 30.245,
+        "p90AbsoluteKBps": 97.098
+      },
+      "byteTide": {
+        "meanAbsoluteKBps": 42.001,
+        "medianAbsoluteKBps": 28.37,
+        "p90AbsoluteKBps": 95.572
+      }
+    }
+  }
+]
